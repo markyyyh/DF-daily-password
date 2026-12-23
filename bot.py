@@ -119,7 +119,7 @@ message = f"""△Daily password
 AZ3：{passwords["AZ3"]}
 
 Hope every1 got HOAs before u evacuationed
-tip:HOA=Heart Of Africa """
+tip:HOA=Heart Of Africa. """
 
 
 
